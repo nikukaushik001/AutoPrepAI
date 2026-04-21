@@ -1,0 +1,47 @@
+.feedback-card {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  color: #eee;
+  margin-top: 1rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+
+.feedback-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.score-badge {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 8px;
+}
+.score-badge.high { background: #1a6b3c; color: #2ecc71; }
+.score-badge.mid  { background: #6b4a1a; color: #f39c12; }
+.score-badge.low  { background: #6b1a1a; color: #e74c3c; }
+
+.word-count { color: #aaa; font-size: 0.85rem; }
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.kw-tag {
+  background: #0f3460;
+  color: #7ec8e3;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.78rem;
+}
+
+.feedback-section { margin-top: 0.75rem; }
+.feedback-section h4 { margin-bottom: 0.3rem; font-size: 0.95rem; }
+.feedback-section ul { margin: 0; padding-left: 1.25rem; }
+.feedback-section li { font-size: 0.88rem; color: #ccc; margin-bottom: 0.2rem; }
