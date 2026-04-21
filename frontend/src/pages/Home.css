@@ -1,0 +1,36 @@
+.page {
+  min-height: calc(100vh - 60px);
+  background: #0f3460;
+  padding: 2rem 1rem;
+  color: #eee;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #e94560;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  color: #aaa;
+  font-size: 1.05rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.analysis-result {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.word-count-note {
+  text-align: center;
+  color: #aaa;
+  font-size: 0.88rem;
+  margin-top: 0.5rem;
+}

@@ -1,0 +1,48 @@
+.charts-row {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.chart-card {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 1.5rem;
+  flex: 1 1 280px;
+  max-width: 380px;
+  color: #eee;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+
+.chart-card h3 { margin-bottom: 1rem; font-size: 1rem; }
+
+.more-skills { color: #aaa; font-size: 0.8rem; margin-top: 0.5rem; }
+
+.donut-card { display: flex; flex-direction: column; align-items: center; }
+
+.donut-wrap {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-label {
+  position: absolute;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e94560;
+}
+
+.score-tag {
+  margin-top: 0.75rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.score-tag.good  { color: #2ecc71; }
+.score-tag.ok    { color: #f39c12; }
+.score-tag.low   { color: #e74c3c; }
